@@ -36,3 +36,5 @@ fireTV (even on stick).
 
 And if you by a chance know any way to adjust fireTV volume, please let me know. 
 That's my next pain point with this device...
+
+Original guide is taken from [there](http://thorn.piekielko.pl/keyboard.html)
