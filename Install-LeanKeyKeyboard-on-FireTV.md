@@ -7,7 +7,7 @@ Install LeanKeyKeyboard on FireTV
  * Enable "ADB Debugging" and "Apps from Unknown Sources" in Developer Options
  * Install "ES File Explorer" from Amazon App Store (search for "Es File")
  * Download and install provided [apk](https://github.com/yuliskov/LeanKeyKeyboard/releases)
- * Issue adb commands to enable keyboard:  
+ * Connect via adb and issue following commands:  
 `ime enable org.liskovsoft.leankeykeyboard.pro/com.google.leanback.ime.LeanbackImeService`  
 `ime set org.liskovsoft.leankeykeyboard.pro/com.google.leanback.ime.LeanbackImeService`
  * Done
