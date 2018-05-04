@@ -23,10 +23,12 @@ to your services), will also not get in the way if you are using  external keybo
 4. Install LeanKey Keyboard
 5. On your computer, open command line using Minimal ADB and fastboot and enter following commands:
 
+```
 adb connect IP  
 adb shell  
 ime enable org.liskovsoft.leankeykeyboard.pro/com.google.leanback.ime.LeanbackImeService  
 ime set org.liskovsoft.leankeykeyboard.pro/com.google.leanback.ime.LeanbackImeService
+```
 
 Remember to replace IP (marked red) with IP of your device.
 
