@@ -32,8 +32,8 @@ adb shell ime set com.liskovsoft.leankeyboard/.ime.LeanbackImeService
 *Activate Play Store version*
 ```
 adb connect IP  
-adb shell ime enable org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.keyboard.leanback.ime.LeanbackImeService  
-adb shell ime set org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.keyboard.leanback.ime.LeanbackImeService
+adb shell ime enable org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.ime.LeanbackImeService  
+adb shell ime set org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.ime.LeanbackImeService
 ```
 
 Remember to replace IP (marked red) with IP of your device.
