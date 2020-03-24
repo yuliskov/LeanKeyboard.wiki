@@ -23,17 +23,17 @@ to your services), will also not get in the way if you are using  external keybo
 4. Install LeanKey Keyboard
 5. On your computer, open command line using Minimal ADB and fastboot and enter following commands:
 
-*Origin version*
+*Activate Origin version*
 ```
 adb connect <device_ip>  
 adb shell ime enable com.liskovsoft.leankeyboard/.ime.LeanbackImeService  
-adb shell  ime set com.liskovsoft.leankeyboard/.ime.LeanbackImeService
+adb shell ime set com.liskovsoft.leankeyboard/.ime.LeanbackImeService
 ```
-*Play Store version*
+*Activate Play Store version*
 ```
 adb connect <device_ip>  
 adb shell ime enable org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.keyboard.leanback.ime.LeanbackImeService  
-adb shell  ime set org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.keyboard.leanback.ime.LeanbackImeService
+adb shell ime set org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.keyboard.leanback.ime.LeanbackImeService
 ```
 
 Remember to replace IP (marked red) with IP of your device.
