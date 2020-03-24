@@ -25,13 +25,13 @@ to your services), will also not get in the way if you are using  external keybo
 
 *Activate Origin version*
 ```
-adb connect <device_ip>  
+adb connect IP  
 adb shell ime enable com.liskovsoft.leankeyboard/.ime.LeanbackImeService  
 adb shell ime set com.liskovsoft.leankeyboard/.ime.LeanbackImeService
 ```
 *Activate Play Store version*
 ```
-adb connect <device_ip>  
+adb connect IP  
 adb shell ime enable org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.keyboard.leanback.ime.LeanbackImeService  
 adb shell ime set org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.keyboard.leanback.ime.LeanbackImeService
 ```
